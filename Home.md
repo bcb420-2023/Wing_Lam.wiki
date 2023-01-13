@@ -5,4 +5,5 @@ I am a final year undergraduate student at U of T doing a computer science major
 My email is: jessiewingchung.lam@mail.utoronto.ca
 
 Journal 
+
 	Account Setup
