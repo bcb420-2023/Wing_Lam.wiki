@@ -6,6 +6,7 @@ My email is: jessiewingchung.lam@mail.utoronto.ca
 
 ## Journal
 [1.1 Course Journal](https://github.com/bcb420-2023/Wing_Lam/wiki/1.1-Course-Journal)
+
 [1.2 Account Setup](https://github.com/bcb420-2023/Wing_Lam/wiki/1.2-Account-Set-Up)
 
 ## Insights
