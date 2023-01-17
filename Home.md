@@ -10,4 +10,4 @@ My email is: jessiewingchung.lam@mail.utoronto.ca
 [1.2 Account Setup](https://github.com/bcb420-2023/Wing_Lam/wiki/1.2-Account-Set-Up)
 
 ## Insights
-To be added...
+[Insights page](https://github.com/bcb420-2023/Wing_Lam/wiki/Insights)
