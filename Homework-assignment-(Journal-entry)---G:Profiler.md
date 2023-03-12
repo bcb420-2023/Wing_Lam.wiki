@@ -1,5 +1,5 @@
 # Overview
-Goal: Run a g profiler enrich analysis 
+Goal: Run a g profiler enrichment analysis and explore the tool
 
 Time estimated: 2 hours
 
