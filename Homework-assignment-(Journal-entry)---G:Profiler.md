@@ -47,7 +47,7 @@ Results
 
 4. Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
 
-    Yes, the top result for GO BP is now regulation of leukocyte proliferation, and the top result of REAC is now immunoregulatory interactions between a Lymphoid and non-Lymphoid cell
+    Yes, the top term for GO BP is now regulation of leukocyte proliferation, and the top term of REAC is now immunoregulatory interactions between a Lymphoid and non-Lymphoid cell
 
 5. Which of the 4 ovarian cancer expression subtypes do you think this list represents?
 
