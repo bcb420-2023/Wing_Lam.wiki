@@ -3,7 +3,7 @@ Goal: Run a g profiler enrich analysis
 
 Time estimated: 2 hours
 
-Actual time spent:
+Actual time spent: 2 hours
 
 # Instructions given on Quercus
 Use this list of genes:[genelist.txt](https://github.com/bcb420-2020/Student_Wiki/blob/master/genelist.txt) as your query set and run a [g:profiler](https://biit.cs.ut.ee/gprofiler/gost) enrichment analysis with the following parameters:
@@ -49,7 +49,8 @@ Results
 
 4. Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
 
-Yes, the top result for GO BP is now regulation of leukocyte proliferation, and the top result of REAC is now immunoregulatory interactions between a Lymphoid and non-Lymphoid cell
+    Yes, the top result for GO BP is now regulation of leukocyte proliferation, and the top result of REAC is now immunoregulatory interactions between a Lymphoid and non-Lymphoid cell
 
 5. Which of the 4 ovarian cancer expression subtypes do you think this list represents?
-Likely the immunoreactive subtype as the top terms are related to the immune system. 
+
+    Likely the immunoreactive subtype as the top terms are related to the immune system. 
