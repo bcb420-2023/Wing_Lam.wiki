@@ -11,7 +11,7 @@ Use this list of genes: [genelist.txt](https://github.com/bcb420-2020/Student_Wi
 * Multiple hypothesis testing - Benjamini hochberg
 
 # Procedure 
-The following procedures in the BCB420 lecture7_annotations_and_ORA recording by Ruth Isserlin 
+The following steps follow the last 10 minutes of the G:Profiler demo in the BCB420 lecture7_annotations_and_ORA recording by Ruth Isserlin 
 * went to [g:profiler](https://biit.cs.ut.ee/gprofiler/gost)
 * copied and pasted the genes in [genelist.txt](https://github.com/bcb420-2020/Student_Wiki/blob/master/genelist.txt) to the query input space under g:GOSt (default option)
 * Under "Advanced options" switch to Benjamini-Hochberg FDR, select "All Results" so we also see non-significant results 
