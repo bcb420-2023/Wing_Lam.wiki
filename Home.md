@@ -9,5 +9,19 @@ My email is: jessiewingchung.lam@mail.utoronto.ca
 
 [1.2 Account Setup](https://github.com/bcb420-2023/Wing_Lam/wiki/1.2-Account-Set-Up)
 
+[1.3 General Course Prep](https://github.com/bcb420-2023/Wing_Lam/wiki/1.3-General-Course-Prep)
+
+[1.4 R basics](https://github.com/bcb420-2023/Wing_Lam/wiki/1.4-R-basics)
+
+[1.5 Bioinformatics Basics](https://github.com/bcb420-2023/Wing_Lam/wiki/1.5-Bioinformatics-Basics)
+
+[1.6 Learning Docker](https://github.com/bcb420-2023/Wing_Lam/wiki/1.6-Learning-Docker)
+
+[1.7 Docker Assignment](https://github.com/bcb420-2023/Wing_Lam/wiki/1.7-Docker-homework-assignment)
+
+[2.0 Assignment 1](https://github.com/bcb420-2023/Wing_Lam/wiki/2.0-Assignment-1)
+
+[2.1 Annotation sources homework assignment](https://github.com/bcb420-2023/Wing_Lam/wiki/2.1-Annotation-sources-homework-assignment)
+
 ## Insights
 [Insights page](https://github.com/bcb420-2023/Wing_Lam/wiki/Insights)
