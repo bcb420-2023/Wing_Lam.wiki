@@ -27,8 +27,6 @@ Results
 # Questions to answer 
 1. What is the top term returned in each data source?
 
-    Note that these results are for when I switch the term size from 1 to 10000, to 1 to 200
-
     For GO:BP - immune system process
     
     For REAC - immune system
