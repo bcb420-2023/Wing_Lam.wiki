@@ -27,11 +27,11 @@ Results
 # Questions to answer 
 1. What is the top term returned in each data source?
 
-    For GO:BP - immune system process
+    * For GO:BP - immune system process
     
-    For REAC - immune system
+    * For REAC - immune system
 
-    For WP - allograft rejection 
+    * For WP - allograft rejection 
 
 2. How many genes are in each of the above genesets returned? (hint, in the Detailed results tab of g:profiler results if you click on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and number of genes in your query that are also in your term)
 
