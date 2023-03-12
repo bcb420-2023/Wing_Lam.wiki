@@ -6,11 +6,12 @@ Time estimated: 2 hours
 Actual time spent: 2 hours
 
 # Instructions given on Quercus
-Use this list of genes:[genelist.txt](https://github.com/bcb420-2020/Student_Wiki/blob/master/genelist.txt) as your query set and run a [g:profiler](https://biit.cs.ut.ee/gprofiler/gost) enrichment analysis with the following parameters:
+Use this list of genes: [genelist.txt](https://github.com/bcb420-2020/Student_Wiki/blob/master/genelist.txt) as your query set and run a [g:profiler](https://biit.cs.ut.ee/gprofiler/gost) enrichment analysis with the following parameters:
 * Data sources: Reactome, Go biological process, and Wiki pathways
 * Multiple hypothesis testing - Benjamini hochberg
 
 # Procedure 
+The following procedures in the BCB420 lecture7_annotations_and_ORA recording by Ruth Isserlin 
 * went to [g:profiler](https://biit.cs.ut.ee/gprofiler/gost)
 * copied and pasted the genes in [genelist.txt](https://github.com/bcb420-2020/Student_Wiki/blob/master/genelist.txt) to the query input space under g:GOSt (default option)
 * Under "Advanced options" switch to Benjamini-Hochberg FDR, select "All Results" so we also see non-significant results 
