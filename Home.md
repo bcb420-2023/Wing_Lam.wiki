@@ -23,5 +23,9 @@ My email is: jessiewingchung.lam@mail.utoronto.ca
 
 [2.1 Annotation sources homework assignment](https://github.com/bcb420-2023/Wing_Lam/wiki/2.1-Annotation-sources-homework-assignment)
 
+[2.2 Assignment 2](https://github.com/bcb420-2023/Wing_Lam/wiki/2.2-Assignment-2)
+
+[2.3 Homework assignment (Journal entry) G:Profiler](https://github.com/bcb420-2023/Wing_Lam/wiki/Homework-assignment-(Journal-entry)---G:Profiler)
+
 ## Insights
 [Insights page](https://github.com/bcb420-2023/Wing_Lam/wiki/Insights)
