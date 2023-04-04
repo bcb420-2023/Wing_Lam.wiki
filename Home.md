@@ -31,6 +31,3 @@ My email is: jessiewingchung.lam@mail.utoronto.ca
 
 [2.5 Assignment 3 Data set Pathway and Network Analysis
 ](https://github.com/bcb420-2023/Wing_Lam/wiki/2.5-Assignment-3---Data-set-Pathway-and-Network-Analysis)
-
-## Insights
-[Insights page](https://github.com/bcb420-2023/Wing_Lam/wiki/Insights)
